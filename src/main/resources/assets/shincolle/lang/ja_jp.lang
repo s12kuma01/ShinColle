@@ -2,7 +2,7 @@
 // ※ わざとひらがなを使わずカタカナにし、カタカナが続く場合は スペースを空けるようにしてあります。
 
 # Creative Tab
-itemGroup.shincolle=ShinColle
+itemGroup.shincolle=深これ
 
 # Block
 tile.shincolle:BlockAbyssium.name=深海金属ブロック
